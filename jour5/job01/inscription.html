@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Inscription</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+	<a href="inscription.html">Inscription</a> |
+	<a href="connexion.html">Connexion</a>
+</nav>
+
+<h2>Inscription</h2>
+
+<form id="inscription-form" novalidate>
+	<label for="nom">Nom</label>
+	<input id="nom" name="nom" placeholder="Nom" required>
+	<small id="error-nom" class="error"></small>
+
+	<label for="prenom">Prénom</label>
+	<input id="prenom" name="prenom" placeholder="Prénom" required>
+	<small id="error-prenom" class="error"></small>
+
+	<label for="email">Email</label>
+	<input id="email" name="email" type="email" placeholder="exemple@domaine.tld" required>
+	<small id="error-email" class="error"></small>
+
+	<label for="password">Mot de passe</label>
+	<input id="password" name="password" type="password" placeholder="Mot de passe (min 6 caractères)" minlength="6" required>
+	<small id="error-password" class="error"></small>
+
+	<label for="adresse">Adresse</label>
+	<input id="adresse" name="adresse" placeholder="Adresse" required>
+	<small id="error-adresse" class="error"></small>
+
+	<label for="cp">Code postal</label>
+	<input id="cp" name="cp" type="text" placeholder="75000" pattern="\d{5}" minlength="5" maxlength="5" required>
+	<small id="error-cp" class="error"></small>
+
+	<button type="submit">S'inscrire</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>

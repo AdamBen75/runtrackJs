@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Connexion</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+	<a href="inscription.html">Inscription</a> |
+	<a href="connexion.html">Connexion</a>
+</nav>
+
+<h2>Connexion</h2>
+
+<form id="connexion-form" novalidate>
+	<label for="login-email">Email</label>
+	<input id="login-email" name="login-email" type="email" placeholder="exemple@domaine.tld" required>
+	<small id="error-login-email" class="error"></small>
+
+	<label for="login-password">Mot de passe</label>
+	<input id="login-password" name="login-password" type="password" placeholder="Mot de passe" minlength="6" required>
+	<small id="error-login-password" class="error"></small>
+
+	<button type="submit">Se connecter</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
